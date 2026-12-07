@@ -1,4 +1,4 @@
-AI Engineer Skill
+AI Engineer Skills
 Professional skill system for AI · ML · Data Science · Data Analytics engineers. Works with Claude Code, Cursor, Windsurf, Cline, Copilot, Continue, Zed, and any AI coding tool.
 
 At a Glance
